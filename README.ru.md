@@ -1,6 +1,7 @@
 <div align="center">
   <img src="media/pixelmind-cover.png" alt="PIXELMIND от FiL Design">
   <p><a href="README.md">English</a> · <strong>Русский</strong></p>
+  <img src="media/pixelmind.png" width="104" alt="Монограмма PIXELMIND PM">
   <p>Просматривай папки с фото и видео, сравнивай кадры, редактируй изображения и собирай промпты по референсам.</p>
   <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Выпуски для Windows x64</strong></a></p>
   <p><a href="#установка">Установка</a> · <a href="#возможности">Возможности</a> · <a href="#ai-studio">AI Studio</a></p>
