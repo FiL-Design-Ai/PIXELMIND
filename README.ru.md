@@ -3,7 +3,7 @@
   <p><a href="README.md">English</a> · <strong>Русский</strong></p>
   <img src="media/pixelmind.png" width="104" alt="Монограмма PIXELMIND PM">
   <p>Просматривай папки с фото и видео, сравнивай кадры, редактируй изображения и собирай промпты по референсам.</p>
-  <p><strong>Версия 1.0.0 для Windows x64 готовится к выпуску.</strong><br>После проверки файлы появятся на <a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases">странице выпусков</a>.</p>
+  <p><strong><a href="#установка">Скачать для Windows x64</a></strong> · <a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases/tag/v1.0.0">Описание выпуска 1.0.0</a></p>
   <p><a href="#установка">Установка</a> · <a href="#возможности">Возможности</a> · <a href="#локальное-видео">Локальное видео</a> · <a href="#ai-studio">AI Studio</a></p>
 </div>
 
@@ -12,13 +12,13 @@
 ## Установка
 
 1. Установи [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist), если его ещё нет.
-2. После выхода версии скачай `SHA256SUMS.txt` и один EXE. Выбери **portable** для запуска без установки или **установщик** для установки в свою учётную запись Windows.
+2. Скачай [`SHA256SUMS.txt`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/SHA256SUMS.txt) и один EXE. Выбери **portable** для запуска без установки или **установщик** для установки в свою учётную запись Windows.
 3. Сверь SHA‑256 файла с `SHA256SUMS.txt` из выпуска и запусти EXE. Оба файла поставляются без цифровой подписи.
 
 | Формат | Файл |
 | --- | --- |
-| Portable | `PIXELMIND-Portable-1.0.0.exe` |
-| Установщик | `PIXELMIND-Setup-1.0.0.exe` |
+| Portable | [`PIXELMIND-Portable-1.0.0.exe`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/PIXELMIND-Portable-1.0.0.exe) |
+| Установщик | [`PIXELMIND-Setup-1.0.0.exe`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/PIXELMIND-Setup-1.0.0.exe) |
 
 <details>
 <summary>Проверить SHA‑256 в PowerShell</summary>
@@ -86,7 +86,7 @@ MP4, WebM, MOV и M4V открываются в быстром просмотр�
 
 Отдельная лицензия на приложение PIXELMIND не опубликована. Исходный код приложения закрыт.
 
-[Лицензии сторонних компонентов](notices/README.md) относятся к перечисленным в них компонентам. В объёме, предусмотренном разделом 6 GNU LGPL 2.1, ты можешь изменять оболочки запуска и установки для Windows для собственного использования и выполнять обратную разработку для отладки таких изменений. См. [уведомления и инструкции по пересборке оболочек](notices/packaging/README.md). В комплект выпуска входит `THIRD-PARTY-NOTICES.zip`.
+[Лицензии сторонних компонентов](notices/README.md) относятся к перечисленным в них компонентам. В объёме, предусмотренном разделом 6 GNU LGPL 2.1, ты можешь изменять оболочки запуска и установки для Windows для собственного использования и выполнять обратную разработку для отладки таких изменений. См. [уведомления и инструкции по пересборке оболочек](notices/packaging/README.md). В комплект выпуска входит [`THIRD-PARTY-NOTICES.zip`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/THIRD-PARTY-NOTICES.zip).
 
 ## Поддержка
 

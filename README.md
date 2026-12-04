@@ -3,7 +3,7 @@
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
   <img src="media/pixelmind.png" width="104" alt="PIXELMIND PM monogram">
   <p>Browse photos and videos, compare images, edit photos, and turn image references into prompts on Windows.</p>
-  <p><strong>Version 1.0.0 for Windows x64 is in final testing.</strong><br>Downloads will appear on the <a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases">Releases page</a> after testing.</p>
+  <p><strong><a href="#installation">Download for Windows x64</a></strong> · <a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases/tag/v1.0.0">Release notes 1.0.0</a></p>
   <p><a href="#installation">Installation</a> · <a href="#features">Features</a> · <a href="#local-video">Local video</a> · <a href="#ai-studio">AI Studio</a></p>
 </div>
 
@@ -12,13 +12,13 @@
 ## Installation
 
 1. Install the [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) if it is missing.
-2. Once the release is available, download `SHA256SUMS.txt` and one EXE. Choose **portable** to run PIXELMIND directly or the **installer** to install it for your Windows account.
+2. Download [`SHA256SUMS.txt`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/SHA256SUMS.txt) and one EXE. Choose **portable** to run PIXELMIND directly or the **installer** to install it for your Windows account.
 3. Check the EXE's SHA-256 against `SHA256SUMS.txt` before running it. Both EXEs are unsigned.
 
 | Format | File |
 | --- | --- |
-| Portable | `PIXELMIND-Portable-1.0.0.exe` |
-| Installer | `PIXELMIND-Setup-1.0.0.exe` |
+| Portable | [`PIXELMIND-Portable-1.0.0.exe`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/PIXELMIND-Portable-1.0.0.exe) |
+| Installer | [`PIXELMIND-Setup-1.0.0.exe`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/PIXELMIND-Setup-1.0.0.exe) |
 
 <details>
 <summary>Check SHA-256 in PowerShell</summary>
@@ -86,7 +86,7 @@ Chat and prompt generation were tested with a local Qwen 3.5 9B model through an
 
 No separate license for the PIXELMIND application has been published. The application source code is private.
 
-The [third-party licenses](notices/README.md) apply to the listed components. Under section 6 of GNU LGPL 2.1, you may modify the Windows launch and installation wrappers for your own use and reverse engineer them to debug those modifications. See the [wrapper notices and rebuild instructions](notices/packaging/README.md). The release package includes `THIRD-PARTY-NOTICES.zip`.
+The [third-party licenses](notices/README.md) apply to the listed components. Under section 6 of GNU LGPL 2.1, you may modify the Windows launch and installation wrappers for your own use and reverse engineer them to debug those modifications. See the [wrapper notices and rebuild instructions](notices/packaging/README.md). The release package includes [`THIRD-PARTY-NOTICES.zip`](https://github.com/FiL-Design-Ai/PIXELMIND/releases/download/v1.0.0/THIRD-PARTY-NOTICES.zip).
 
 ## Support
 
