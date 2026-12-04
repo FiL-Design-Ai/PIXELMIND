@@ -1,8 +1,6 @@
 <div align="center">
-  <a href="https://github.com/FiL-Design-Ai"><img src="media/fil-design.png" width="136" height="136" alt="FiL Design"></a>
+  <img src="media/pixelmind-cover.png" alt="PIXELMIND by FiL Design">
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
-  <img src="media/pixelmind.png" width="104" alt="PIXELMIND PM monogram">
-  <h1>PIXELMIND</h1>
   <p>Browse photos and videos, compare images, edit photos, and turn image references into prompts on Windows.</p>
   <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Windows x64 releases</strong></a></p>
   <p><a href="#installation">Installation</a> · <a href="#features">Features</a> · <a href="#local-video">Local video</a> · <a href="#ai-studio">AI Studio</a></p>
