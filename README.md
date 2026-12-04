@@ -2,7 +2,7 @@
   <img src="media/pixelmind.png" width="104" alt="Монограмма PIXELMIND PM">
   <h1>PIXELMIND</h1>
   <p>Просматривай папки с фото и видео, сравнивай кадры, редактируй изображения и собирай промпты по референсам.</p>
-  <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases/latest"><strong>Скачать для Windows x64</strong></a></p>
+  <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Выпуски для Windows x64</strong></a></p>
   <p><a href="#установка">Установка</a> · <a href="#возможности">Возможности</a> · <a href="#ai-studio">AI Studio</a></p>
 </div>
 
@@ -12,7 +12,7 @@
 
 1. Установи [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist), если его ещё нет.
 2. Выбери **portable**, чтобы открыть приложение напрямую, или **установщик**, чтобы установить PIXELMIND для текущего пользователя.
-3. Сверь SHA‑256 файла с `SHA256SUMS.txt` из выпуска и запусти EXE. Оба файла выпущены без цифровой подписи.
+3. Сверь SHA‑256 файла с `SHA256SUMS.txt` из выпуска и запусти EXE. Оба файла поставляются без цифровой подписи.
 
 | Формат | Файл |
 | --- | --- |
@@ -73,4 +73,4 @@ MP4, WebM, MOV и M4V открываются в быстром просмотр�
 - При быстрой прокрутке большой папки загрузка миниатюр иногда запаздывает.
 - Сохранение встроенных профилей Display P3 и Adobe RGB-совместимого A98C проверено на тестовых файлах. Точность отображения этих цветов на экране аппаратной цветопробой пока не подтверждена.
 
-[Уведомления о сторонних компонентах](notices/README.md) также доступны в файле `THIRD-PARTY-NOTICES.zip` на [странице выпуска](https://github.com/FiL-Design-Ai/PIXELMIND/releases/latest).
+[Уведомления о сторонних компонентах](notices/README.md) входят в файл `THIRD-PARTY-NOTICES.zip` в [комплекте выпуска](https://github.com/FiL-Design-Ai/PIXELMIND/releases).
