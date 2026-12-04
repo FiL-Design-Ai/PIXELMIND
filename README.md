@@ -1,26 +1,27 @@
 <div align="center">
-  <img src="media/pixelmind.png" width="104" alt="Монограмма PIXELMIND PM">
+  <p><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
+  <img src="media/pixelmind.png" width="104" alt="PIXELMIND PM monogram">
   <h1>PIXELMIND</h1>
-  <p>Просматривай папки с фото и видео, сравнивай кадры, редактируй изображения и собирай промпты по референсам.</p>
-  <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Выпуски для Windows x64</strong></a></p>
-  <p><a href="#установка">Установка</a> · <a href="#возможности">Возможности</a> · <a href="#ai-studio">AI Studio</a></p>
+  <p>Browse photos and videos, compare images, edit photos, and turn image references into prompts on Windows.</p>
+  <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Windows x64 releases</strong></a></p>
+  <p><a href="#installation">Installation</a> · <a href="#features">Features</a> · <a href="#local-video">Local video</a> · <a href="#ai-studio">AI Studio</a></p>
 </div>
 
-![Галерея PIXELMIND с коллекцией пейзажей и панелью фильтров](media/gallery.png)
+![PIXELMIND gallery showing a landscape collection and format filters](media/gallery.png)
 
-## Установка
+## Installation
 
-1. Установи [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist), если его ещё нет.
-2. Выбери **portable**, чтобы открыть приложение напрямую, или **установщик**, чтобы установить PIXELMIND для текущего пользователя.
-3. Сверь SHA‑256 файла с `SHA256SUMS.txt` из выпуска и запусти EXE. Оба файла поставляются без цифровой подписи.
+1. Install the [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) if it is missing.
+2. Choose the **portable** EXE to run PIXELMIND directly or the **installer** to install it for your Windows account.
+3. Check the EXE's SHA-256 against `SHA256SUMS.txt` before running it. Both EXEs are unsigned.
 
-| Формат | Файл |
+| Format | File |
 | --- | --- |
 | Portable | `PIXELMIND-Portable-1.0.0.exe` |
-| Установщик | `PIXELMIND-Setup-1.0.0.exe` |
+| Installer | `PIXELMIND-Setup-1.0.0.exe` |
 
 <details>
-<summary>Проверить SHA‑256 в PowerShell</summary>
+<summary>Check SHA-256 in PowerShell</summary>
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\PIXELMIND-Setup-1.0.0.exe"
@@ -28,53 +29,53 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\PIXELMIND-Setup-1.0.0.exe"
 
 </details>
 
-Движок входит в оба EXE. При первом запуске можно пропустить настройку AI-провайдеров и сразу открыть папку через `Ctrl+O`.
+Both EXEs include the local engine. On first launch, you can skip AI provider setup and open a folder with `Ctrl+O`.
 
-## Возможности
+## Features
 
-- **Галерея и Viewer.** Поиск по имени, история папок, фильтр форматов, коллекции и рейтинги. `Пробел` открывает быстрый просмотр, `Enter` — полноэкранный Viewer.
-- **Compare Studio.** Шторка, просмотр рядом, чередование, разница и раскладка 2×2. Масштаб и сдвиг кадров можно синхронизировать.
-- **Metadata.** По `Ctrl+I` доступны данные EXIF, цвета, промпты и параметры генерации, если они сохранены в изображении.
-- **Фоторедактор.** Кадрирование, коррекция цвета, ретушь, разметка и экспорт. В Batch Studio можно применить настройки к серии копий.
+- **Gallery and Viewer.** Search by filename, browse folder history, filter formats, and organize images with collections and ratings. Press `Space` for Quick Look or `Enter` for the fullscreen Viewer.
+- **Compare Studio.** Compare images with a slider, side-by-side view, blink, difference, or a 2×2 grid. Sync zoom and pan across images.
+- **Metadata.** Press `Ctrl+I` to see EXIF data, colors, prompts, and generation settings where the image contains them.
+- **Photo Editor.** Crop, adjust colors, retouch, annotate, and export. Batch Studio applies the same edits to a set of copies.
 
-![Два пейзажа в режиме шторки Compare Studio](media/compare.png)
+![Compare Studio using the slider to compare two landscapes](media/compare.png)
 
 <details>
-<summary>Фоторедактор</summary>
+<summary>Photo Editor</summary>
 
-![Фоторедактор PIXELMIND с изображением и панелью коррекции](media/editor.png)
+![PIXELMIND Photo Editor showing an image and adjustment controls](media/editor.png)
 
 </details>
 
-## Локальное видео
+## Local video
 
-MP4, WebM, MOV и M4V открываются в быстром просмотре и Viewer. Есть пауза, перемотка и громкость. Проверены H.264/AAC для MP4, MOV и M4V и VP9/Opus для WebM. Поддержка других кодеков зависит от декодеров Electron. В галерее видео обозначается значком формата.
+Open MP4, WebM, MOV, and M4V files in Quick Look or Viewer. You can play, pause, seek, and adjust the volume. H.264/AAC was tested in MP4, MOV, and M4V, and VP9/Opus in WebM. Other codecs depend on Electron's decoders. Video thumbnails show the file format.
 
-![Локальный ролик в плеере PIXELMIND](media/video.png)
+![A local video in the PIXELMIND player](media/video.png)
 
 ## AI Studio
 
-`Ctrl+M` открывает обычный чат, чат с изображением и описание кадра для промпта. Локальные модели подключаются через Ollama или LM Studio. Сервер и веса устанавливаются отдельно. Облачные модели требуют собственного ключа. Для неизвестного тарифа генерация заблокирована, пока пользователь явно не разрешит возможные списания.
+Press `Ctrl+M` to open AI Studio for General Chat, Image Chat, and Vision Prompt. Connect local models through Ollama or LM Studio and install the model server and weights separately. Cloud models require your own API key. When a model's pricing is unknown, requests are blocked unless you explicitly allow possible charges.
 
-В этой сборке генерация проверена с локальной моделью Qwen 3.5 9B через совместимый с LM Studio сервер. Доступность облачной генерации зависит от ключа и тарифа провайдера.
+Generation was tested with a local Qwen 3.5 9B model through an LM Studio-compatible server. Cloud access depends on your API key and provider plan.
 
-Обычный чат отправляет провайдеру текст. В чате с изображением видно, какой файл прикреплён. Галерея, просмотр и редактор работают локально.
+General Chat sends text only. Image Chat shows the attached file. The gallery, viewer, and editor run locally.
 
 <details>
-<summary>Пример чата с изображением</summary>
+<summary>Image Chat example</summary>
 
-![Локальная Qwen объясняет, как горные планы и лодка создают глубину на выбранной иллюстрации](media/ai-studio.png)
+![A local Qwen model explains how mountain layers and a boat create depth in the selected image](media/ai-studio.png)
 
 </details>
 
-## Обновления и известные ограничения
+## Updates and known limitations
 
-- Установленная версия проверяет обновления в настройках, сверяет SHA‑256 установщика и запускает его по команде пользователя. Portable обновляется вручную. Переход на новую версию проверен на локальном тестовом сервере.
-- При быстрой прокрутке большой папки загрузка миниатюр иногда запаздывает.
-- Сохранение встроенных профилей Display P3 и Adobe RGB-совместимого A98C проверено на тестовых файлах. Точность отображения этих цветов на экране аппаратной цветопробой пока не подтверждена.
+- In the installed version, Settings checks for updates. PIXELMIND verifies the installer's SHA-256 and runs it when you choose to update. Update the portable version manually. The update flow was tested on a local server.
+- Thumbnails may take a moment to load when you scroll quickly through a large folder.
+- Preservation of embedded Display P3 and Adobe RGB-compatible A98C profiles was tested. On-screen color accuracy has yet to be verified with a calibrated display.
 
-[Уведомления о сторонних компонентах](notices/README.md) входят в файл `THIRD-PARTY-NOTICES.zip` в [комплекте выпуска](https://github.com/FiL-Design-Ai/PIXELMIND/releases).
+[Third-party notices](notices/README.md) are included in `THIRD-PARTY-NOTICES.zip` on the [releases page](https://github.com/FiL-Design-Ai/PIXELMIND/releases).
 
-## Автор
+## Author
 
 <a href="https://github.com/FiL-Design-Ai"><img src="media/fil-design.png" width="136" height="136" alt="FiL Design"></a>
