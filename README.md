@@ -3,7 +3,7 @@
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
   <img src="media/pixelmind.png" width="104" alt="PIXELMIND PM monogram">
   <p>Browse photos and videos, compare images, edit photos, and turn image references into prompts on Windows.</p>
-  <p><a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases"><strong>Windows x64 releases</strong></a></p>
+  <p><strong>Version 1.0.0 for Windows x64 is in final testing.</strong><br>Downloads will appear on the <a href="https://github.com/FiL-Design-Ai/PIXELMIND/releases">Releases page</a> after testing.</p>
   <p><a href="#installation">Installation</a> · <a href="#features">Features</a> · <a href="#local-video">Local video</a> · <a href="#ai-studio">AI Studio</a></p>
 </div>
 
@@ -12,7 +12,7 @@
 ## Installation
 
 1. Install the [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) if it is missing.
-2. Choose the **portable** EXE to run PIXELMIND directly or the **installer** to install it for your Windows account.
+2. Once the release is available, download `SHA256SUMS.txt` and one EXE. Choose **portable** to run PIXELMIND directly or the **installer** to install it for your Windows account.
 3. Check the EXE's SHA-256 against `SHA256SUMS.txt` before running it. Both EXEs are unsigned.
 
 | Format | File |
@@ -55,11 +55,19 @@ Open MP4, WebM, MOV, and M4V files in Quick Look or Viewer. You can play, pause,
 
 ## AI Studio
 
-Press `Ctrl+M` to open AI Studio for General Chat, Image Chat, and Vision Prompt. Connect local models through Ollama or LM Studio and install the model server and weights separately. Cloud models require your own API key. When a model's pricing is unknown, requests are blocked unless you explicitly allow possible charges.
+Press `Ctrl+M` to open AI Studio. To write a prompt from a photo, open **Vision Prompt**, choose a model that accepts images, and check the selected photo before generating.
 
-Generation was tested with a local Qwen 3.5 9B model through an LM Studio-compatible server. Cloud access depends on your API key and provider plan.
+### Avoiding cloud charges
 
-General Chat sends text only. Image Chat shows the attached file. The gallery, viewer, and editor run locally.
+- **On your computer.** Install Ollama or LM Studio, download a model and start the server on your computer. Choose **Local** in the model picker. A model running on your computer needs no cloud API key.
+- **In the cloud.** Choose **Free only** and leave **Allow possible charges** unchecked. PIXELMIND recognizes `openrouter/free` and model IDs ending in `:free` on the official OpenRouter service. You need your own API key. Check the provider’s current terms and limits.
+- **Google and other models marked “Price unknown”.** PIXELMIND cannot verify your billing plan. These models are hidden under **Free only**. Requests are blocked unless you explicitly allow possible charges.
+
+### What leaves your computer
+
+Browsing and editing files are local. With a cloud provider, **General chat** sends text only. Sending a message in **About image** mode or generating a **Vision Prompt** sends the selected image along with the request. To keep images on your computer, use a model running locally.
+
+Chat and prompt generation were tested with a local Qwen 3.5 9B model through an LM Studio-compatible server. Cloud generation was not tested. Check the output against the image for invented details.
 
 <details>
 <summary>Image Chat example</summary>
@@ -74,4 +82,12 @@ General Chat sends text only. Image Chat shows the attached file. The gallery, v
 - Thumbnails may take a moment to load when you scroll quickly through a large folder.
 - Preservation of embedded Display P3 and Adobe RGB-compatible A98C profiles was tested. On-screen color accuracy has yet to be verified with a calibrated display.
 
-[Third-party notices](notices/README.md) are included in `THIRD-PARTY-NOTICES.zip` on the [releases page](https://github.com/FiL-Design-Ai/PIXELMIND/releases).
+## Terms of use
+
+No separate license for the PIXELMIND application has been published. The application source code is private.
+
+The [third-party licenses](notices/README.md) apply to the listed components. Under section 6 of GNU LGPL 2.1, you may modify the Windows launch and installation wrappers for your own use and reverse engineer them to debug those modifications. See the [wrapper notices and rebuild instructions](notices/packaging/README.md). The release package includes `THIRD-PARTY-NOTICES.zip`.
+
+## Support
+
+[Report a bug on GitHub](https://github.com/FiL-Design-Ai/PIXELMIND/issues). Include your Windows and PIXELMIND versions, whether you used portable or the installer, and steps to reproduce the problem. Remove API keys, personal file paths and private images before posting.
