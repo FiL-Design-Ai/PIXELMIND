@@ -1,4 +1,5 @@
 <div align="center">
+  <a href="https://github.com/FiL-Design-Ai"><img src="media/fil-design.png" width="136" height="136" alt="FiL Design"></a>
   <p><a href="README.md">English</a> · <strong>Русский</strong></p>
   <img src="media/pixelmind.png" width="104" alt="Монограмма PIXELMIND PM">
   <h1>PIXELMIND</h1>
@@ -75,7 +76,3 @@ MP4, WebM, MOV и M4V открываются в быстром просмотр�
 - Сохранение встроенных профилей Display P3 и Adobe RGB-совместимого A98C проверено на тестовых файлах. Точность отображения этих цветов на экране аппаратной цветопробой пока не подтверждена.
 
 [Уведомления о сторонних компонентах](notices/README.md) входят в файл `THIRD-PARTY-NOTICES.zip` в [комплекте выпуска](https://github.com/FiL-Design-Ai/PIXELMIND/releases).
-
-## Автор
-
-<a href="https://github.com/FiL-Design-Ai"><img src="media/fil-design.png" width="136" height="136" alt="FiL Design"></a>
